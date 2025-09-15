@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="my">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Search and Rescue Team Myanmar</title>
+  <style>
+    :root{--accent:#dc2626;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Noto Sans Myanmar UI',Arial;line-height:1.5;margin:0;color:#0f172a;background:#f9fafb}
+    header{background:linear-gradient(90deg,rgba(220,38,38,0.15),rgba(239,68,68,0.08));padding:28px 18px}
+    .container{max-width:980px;margin:0 auto;padding:0 18px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:var(--accent);display:grid;place-items:center;color:white;font-weight:700}
+    h1{margin:8px 0 0;font-size:22px}
+    p.lead{color:var(--muted);margin:8px 0 0}
+    .grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px}
+    .card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .hero{display:flex;flex-direction:column;gap:12px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:10px 14px;border-radius:10px;border:1px solid transparent;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    .btn.ghost{background:transparent;color:var(--accent);border-color:rgba(220,38,38,0.2)}
+    footer{padding:20px 18px;text-align:center;color:var(--muted);font-size:14px}
+    @media(min-width:760px){.grid{grid-template-columns:1fr 360px}.hero{min-height:160px;justify-content:center}}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:12px}
+    .feature{padding:12px;border-radius:8px;background:linear-gradient(180deg,#fff,#fef2f2);border:1px solid #fee2e2}
+    code{background:#f8fafc;padding:4px 6px;border-radius:6px;font-family:monospace;font-size:13px}
+    .footer-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo">SAR</div>
+        <div>
+          <h1>Search and Rescue Team Myanmar</h1>
+          <p class="lead">အသက်ကယ်ခြင်းမှာ မိမိတို့၏ အကောင်းဆုံး ရှင်သန်နေထိုင်မှု ဖြစ်သည်</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <section class="card hero">
+        <div>
+          <h2>မိတ်ဆက်</h2>
+          <p class="muted">Search and Rescue Team Myanmar သည် မြန်မာပြည်တဝှမ်းအတွင်း သဘာဝဘေးအန္တရာယ်များနှင့် လူမှုရေးအရေးပေါ်အခြေအနေများတွင် အသက်အန္တရာယ်ရှိသူများကို အချိန်မှန် အကူအညီပေးနိုင်ရန် တည်ထောင်ထားသော ကယ်ဆယ်ရေးအသင်းဖြစ်ပါသည်။</p>
+        </div>
+
+        <div class="actions">
+          <a class="btn" href="#contact">ဆက်သွယ်ရန်</a>
+          <a class="btn ghost" href="#chatbot">AI Chatbot</a>
+        </div>
+
+        <div class="features">
+          <div class="feature">
+            <strong>အရေးပေါ်အကူအညီ</strong>
+            <div class="muted">အချိန်နှင့်တပြေးညီ အကူအညီပေးနိုင်သည်</div>
+          </div>
+          <div class="feature">
+            <strong>ပူးပေါင်းဆောင်ရွက်</strong>
+            <div class="muted">Volunteer အဖွဲ့အစည်းများပေါင်းစည်းထားသော တိုင်းပြည်အင်အားတစ်ရပ်ဖြစ်သည်</div>
+          </div>
+          <div class="feature">
+            <strong>နယ်ပယ်တဝှမ်း</strong>
+            <div class="muted">မြန်မာပြည် တစ်ဝှမ်း အထောက်အပံ့ပေးနိုင်သည်</div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card" id="contact">
+        <h3>Contact</h3>
+        <p><strong>Phone:</strong> <a href="tel:09694888366">09694888366</a></p>
+        <p><strong>Email:</strong> <a href="mailto:1st.myanmar.sar@gmail.com">1st.myanmar.sar@gmail.com</a></p>
+        <p><strong>Address:</strong> 16.8563, 96.1572</p>
+        <hr />
+        <h4>Google Map</h4>
+        <iframe src="https://www.google.com/maps?q=16.8563,96.1572&hl=es;z=14&amp;output=embed" width="100%" height="200" style="border-radius:8px;border:none"></iframe>
+      </aside>
+    </div>
+
+    <section class="card" id="chatbot" style="margin-top:18px">
+      <h3>AI Chatbot</h3>
+      <p class="muted">အကြောင်းအရာများ မေးမြန်းပြီး အလိုအလျောက် အဖြေများရယူနိုင်ပါသည်</p>
+      <iframe src="https://huggingface.co/spaces/yuntian-deng/ChatGPT" width="100%" height="400" style="border:none;border-radius:12px"></iframe>
+    </section>
+
+  </main>
+
+  <footer>
+    Built with ♥ for Disaster Rescue Team Myanmar
+    <div class="footer-links">
+      <span class="muted">Host: GitHub Pages • Netlify • Vercel</span>
+    </div>
+  </footer>
+</body>
+</html>
